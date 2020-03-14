@@ -58,3 +58,15 @@
 - 分组
     - 展开折叠
     - 顶部附着
+
+## 预览
+
+
+
+
+
+![home](https://tva1.sinaimg.cn/large/006y8mN6gy1g73mvgb7unj308m0io762.jpg)![flex](https://tva1.sinaimg.cn/large/006y8mN6gy1g73mvl80unj308m0ioabb.jpg)![header](https://tva1.sinaimg.cn/large/006y8mN6gy1g73mvso45sj308m0iomye.jpg)
+
+
+
+![footer](https://tva1.sinaimg.cn/large/006y8mN6gy1g73mrpvtgbg308m0iong7.gif)![check_mode](https://tva1.sinaimg.cn/large/006y8mN6gy1g73msf5g9qg308m0iotdk.gif)
